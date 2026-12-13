@@ -1,0 +1,72 @@
+{
+  "assertions": {
+    "A01_date_span_and_hours": {
+      "pass": true,
+      "min_date": "2025-06-20",
+      "max_date": "2026-12-11",
+      "n_days": 540,
+      "hour_range": [
+        8,
+        22
+      ]
+    },
+    "A02_hierarchy_cardinality": {
+      "pass": true,
+      "categories": 8,
+      "spus": 300,
+      "skus": 1684,
+      "commercial_warehouses": 4
+    },
+    "A03_order_items_reconciliation": {
+      "pass": true,
+      "total_order_items": 75872,
+      "valid_order_items": 74910,
+      "order_fulfilled_ledger": 74910,
+      "cancelled_lines": 962
+    },
+    "A04_returns_reconciliation": {
+      "pass": true,
+      "returns_rows": 2443,
+      "ledger_restock": 1589,
+      "ledger_defective": 854
+    },
+    "A05_global_funnel_grain": {
+      "pass": true,
+      "rows": 540,
+      "unique_dates": 540
+    },
+    "A06_catalog_embeddings_integrity": {
+      "pass": true,
+      "rows": 733,
+      "unique_spus": 300,
+      "wise_dim": 768,
+      "sil_dim": 768
+    },
+    "A07_inventory_ledger_balance": {
+      "pass": true,
+      "commercial_sku_wh_rows": 6736,
+      "max_abs_diff": 0,
+      "mismatched_rows": 0
+    },
+    "A08_price_cost_qty_positivity": {
+      "pass": true
+    },
+    "A09_unique_primary_keys": {
+      "pass": true
+    },
+    "A10_referential_integrity": {
+      "pass": true,
+      "orphans": {
+        "order_items_to_orders": 0,
+        "order_items_to_variants": 0,
+        "variants_to_products": 0,
+        "products_to_categories": 0
+      }
+    }
+  },
+  "summary": {
+    "passed": 10,
+    "total": 10,
+    "all_pass": true
+  }
+}

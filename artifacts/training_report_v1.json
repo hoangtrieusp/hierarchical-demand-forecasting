@@ -1,0 +1,46 @@
+{
+  "manifest_sha256": "db846eee3d62c5d02ecd4c89944e6a2ab7086080d08195a0b0bf3ff67e187cf0",
+  "bundle_dir": "C:\\D\\hierarchical-demand-forecasting\\artifacts\\model_bundle_v1",
+  "forecast_parquet": "C:\\D\\hierarchical-demand-forecasting\\artifacts\\forecast_next_28d_20261212_20270108.parquet",
+  "train_window": {
+    "start": "2025-06-20",
+    "end": "2026-12-11"
+  },
+  "forecast_window": {
+    "start": "2026-12-12",
+    "end": "2027-01-08",
+    "horizon_days": 28
+  },
+  "production_gates": {
+    "total_artifact_mb": 6.5156,
+    "artifact_budget_mb": 40.0,
+    "artifact_pass": true,
+    "train_runtime_sec": 93.59,
+    "model_load_sec": 0.129,
+    "batch_inference_sec": 0.42,
+    "batch_budget_sec": 20.0,
+    "batch_pass": true,
+    "cold_start_single_ms": 40.25,
+    "online_budget_ms": 250.0,
+    "online_pass": true,
+    "coherence_max_err": 2.8421709430404007e-13,
+    "coherence_pass": true
+  },
+  "next_28d_total_forecast": {
+    "y_hat_sum": 2058.62,
+    "q10_sum": 97.08,
+    "q90_sum": 4576.3,
+    "avg_daily_y_hat": 73.52
+  },
+  "artifact_files_bytes": {
+    "dual_krr.joblib": 3555597,
+    "macro_point.txt": 502960,
+    "macro_q10.txt": 269773,
+    "macro_q50.txt": 287160,
+    "macro_q90.txt": 282796,
+    "spu_point.txt": 1127201,
+    "spu_q10.txt": 246000,
+    "spu_q50.txt": 273328,
+    "spu_q90.txt": 287313
+  }
+}

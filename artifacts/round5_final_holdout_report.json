@@ -1,0 +1,157 @@
+{
+  "manifest_sha256": "db846eee3d62c5d02ecd4c89944e6a2ab7086080d08195a0b0bf3ff67e187cf0",
+  "holdout_window": {
+    "fold_id": "final_holdout",
+    "train_end": "2026-11-13",
+    "val_start": "2026-11-14",
+    "val_end": "2026-12-11",
+    "target_scope": "gross_units_only_until_2026_12_25_return_embargo"
+  },
+  "champion_model": "M5a_LGBM_Poisson_DynScale_BottomUp",
+  "cold_start_fallback": "DualKRR_ImageSilhouette_Cosine",
+  "models": {
+    "M0_SeasonalNaive7_BottomUp": {
+      "suite_a_loss": 0.8985582255083179,
+      "suite_b_loss": 0.34941578725837874,
+      "suite_c_loss": 0.5376201945518027,
+      "suite_d_loss": 0.5359031171186156,
+      "suite_e_loss": 1.540192926045016,
+      "level_wapes": {
+        "Total": 0.28946395563770794,
+        "Category": 0.5393715341959334,
+        "SPU": 1.3031423290203328,
+        "SPU_WH": 1.4842883548983363,
+        "Category_Channel": 0.8765249537892791
+      },
+      "coverage_80": 0.8822681038408987,
+      "total_bias_pct": 0.15637707948243992,
+      "peak_wape": 0.701010101010101,
+      "coherence_max_err": 0.0,
+      "suite_a_score": 0.0,
+      "suite_b_score": 0.0,
+      "suite_c_score": 0.0,
+      "suite_d_score": 0.0,
+      "suite_e_score": 0.0,
+      "css_score": 0.0,
+      "dm_vs_m0_stat": 0.0,
+      "dm_vs_m0_p": 1.0,
+      "runtime_sec": 0.08
+    },
+    "M5a_Champion_LGBM_Poisson_DynScale_BottomUp": {
+      "suite_a_loss": 0.7870225331345361,
+      "suite_b_loss": 0.24939029326207499,
+      "suite_c_loss": 0.47144598230759405,
+      "suite_d_loss": 0.4283987894364192,
+      "suite_e_loss": 1.2843505537707214,
+      "level_wapes": {
+        "Total": 0.2624466990061017,
+        "Category": 0.43367629204865354,
+        "SPU": 1.170363626512794,
+        "SPU_WH": 1.3647104724419898,
+        "Category_Channel": 0.7039155756631409
+      },
+      "coverage_80": 0.9373007438894793,
+      "total_bias_pct": 0.18367343498078093,
+      "peak_wape": 0.5947770740190854,
+      "coherence_max_err": 1.7053025658242404e-13,
+      "suite_a_score": 0.12412739565172382,
+      "suite_b_score": 0.2862649532270246,
+      "suite_c_score": 0.12308728897242416,
+      "suite_d_score": 0.20060403503568658,
+      "suite_e_score": 0.16611060078769446,
+      "css_score": 0.18777124406927684,
+      "dm_vs_m0_stat": -4.558538483989731,
+      "dm_vs_m0_p": 4.986614103429e-05,
+      "runtime_sec": 93.96
+    },
+    "M5a_Champion_Plus_DualKRR_0day": {
+      "suite_a_loss": 0.7870225331345361,
+      "suite_b_loss": 0.24939029326207499,
+      "suite_c_loss": 0.47144598230759405,
+      "suite_d_loss": 0.4283987894364192,
+      "suite_e_loss": 1.4689888430679137,
+      "level_wapes": {
+        "Total": 0.2624466990061017,
+        "Category": 0.43367629204865354,
+        "SPU": 1.170363626512794,
+        "SPU_WH": 1.3647104724419898,
+        "Category_Channel": 0.7039155756631409
+      },
+      "coverage_80": 0.9373007438894793,
+      "total_bias_pct": 0.18367343498078093,
+      "peak_wape": 0.5947770740190854,
+      "coherence_max_err": 2.8421709430404007e-13,
+      "suite_a_score": 0.12412739565172382,
+      "suite_b_score": 0.2862649532270246,
+      "suite_c_score": 0.12308728897242416,
+      "suite_d_score": 0.20060403503568658,
+      "suite_e_score": 0.0462306258995383,
+      "css_score": 0.1757832465804612,
+      "dm_vs_m0_stat": -4.5585384839897305,
+      "dm_vs_m0_p": 4.9866141034290136e-05,
+      "cold_krr_runtime_sec": 0.16
+    }
+  },
+  "top15_feature_importances_gain": [
+    {
+      "feature": "rm_3",
+      "gain": 4398611.46
+    },
+    {
+      "feature": "trend_7v28",
+      "gain": 3126182.41
+    },
+    {
+      "feature": "clean_rm_28",
+      "gain": 805737.52
+    },
+    {
+      "feature": "post_promo_echo_ratio",
+      "gain": 453889.5
+    },
+    {
+      "feature": "nz_rate_28",
+      "gain": 405983.84
+    },
+    {
+      "feature": "rs_7",
+      "gain": 345997.5
+    },
+    {
+      "feature": "dow",
+      "gain": 320387.45
+    },
+    {
+      "feature": "cv_28",
+      "gain": 269368.12
+    },
+    {
+      "feature": "trend_14v56",
+      "gain": 216929.56
+    },
+    {
+      "feature": "rm_28",
+      "gain": 194366.36
+    },
+    {
+      "feature": "rm_7",
+      "gain": 159285.17
+    },
+    {
+      "feature": "rq90_28",
+      "gain": 150201.76
+    },
+    {
+      "feature": "recent_to_peak_ratio",
+      "gain": 141158.72
+    },
+    {
+      "feature": "raw_lag_7",
+      "gain": 131733.12
+    },
+    {
+      "feature": "rmax_28",
+      "gain": 126986.83
+    }
+  ]
+}

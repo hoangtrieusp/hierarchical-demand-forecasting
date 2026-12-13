@@ -1,0 +1,33 @@
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local data, database & binary model artifacts (keep JSON reports tracked)
+/data/
+/experiments/*.duckdb
+/experiments/*.duckdb.wal
+artifacts/*.parquet
+artifacts/*.zst
+artifacts/*.lgb
+artifacts/*.cbm
+artifacts/*.onnx
+artifacts/*.joblib
+artifacts/model_bundle_v1/
+catboost_info/
+
+# Environment, logs & OS/IDE files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

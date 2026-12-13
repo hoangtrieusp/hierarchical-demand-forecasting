@@ -1,0 +1,149 @@
+{
+  "manifest_version": "v1.0",
+  "data_span": {
+    "start_date": "2025-06-20",
+    "end_date": "2026-12-11",
+    "horizon_days": 28,
+    "timestamp_mode": "wall_clock_date"
+  },
+  "hierarchy": {
+    "core_nodes": 941,
+    "levels": {
+      "Total": 1,
+      "Category": 8,
+      "SPU": 300,
+      "SPU_WH": 600,
+      "Category_Channel": 32
+    },
+    "disaggregated_sku_wh_nodes": 6736,
+    "coherence_tolerance": 1e-06
+  },
+  "scoring": {
+    "anchor_model": "M0_SeasonalNaive7_BottomUp",
+    "css_weights": {
+      "A": 0.2,
+      "B": 0.25,
+      "C": 0.2,
+      "D": 0.25,
+      "E": 0.1
+    },
+    "clip_range": [
+      -1.0,
+      1.0
+    ],
+    "stat_test": "HLN_DM + Paired_Block_Bootstrap + Holm_Bonferroni (alpha=0.05)"
+  },
+  "cv_folds": [
+    {
+      "fold_id": "cv1_tet_2026",
+      "train_start": "2025-06-20",
+      "train_end": "2026-02-06",
+      "oos_calib_start": "2025-12-13",
+      "oos_calib_end": "2026-02-06",
+      "oos_calib_days": 56,
+      "val_start": "2026-02-07",
+      "val_end": "2026-03-06",
+      "val_days": 28,
+      "regime_tag": "tet_peak"
+    },
+    {
+      "fold_id": "cv2_spring_base",
+      "train_start": "2025-06-20",
+      "train_end": "2026-04-17",
+      "oos_calib_start": "2026-01-24",
+      "oos_calib_end": "2026-04-17",
+      "oos_calib_days": 84,
+      "val_start": "2026-04-18",
+      "val_end": "2026-05-15",
+      "val_days": 28,
+      "regime_tag": "spring_baseline"
+    },
+    {
+      "fold_id": "cv3_summer_yoy",
+      "train_start": "2025-06-20",
+      "train_end": "2026-06-26",
+      "oos_calib_start": "2026-04-04",
+      "oos_calib_end": "2026-06-26",
+      "oos_calib_days": 84,
+      "val_start": "2026-06-27",
+      "val_end": "2026-07-24",
+      "val_days": 28,
+      "regime_tag": "summer_yoy"
+    },
+    {
+      "fold_id": "cv4_dd99_autumn",
+      "train_start": "2025-06-20",
+      "train_end": "2026-08-28",
+      "oos_calib_start": "2026-06-06",
+      "oos_calib_end": "2026-08-28",
+      "oos_calib_days": 84,
+      "val_start": "2026-08-29",
+      "val_end": "2026-09-25",
+      "val_days": 28,
+      "regime_tag": "dd99_autumn"
+    },
+    {
+      "fold_id": "cv5_dd1111_peak",
+      "train_start": "2025-06-20",
+      "train_end": "2026-10-16",
+      "oos_calib_start": "2026-07-25",
+      "oos_calib_end": "2026-10-16",
+      "oos_calib_days": 84,
+      "val_start": "2026-10-17",
+      "val_end": "2026-11-13",
+      "val_days": 28,
+      "regime_tag": "dd1111_peak"
+    }
+  ],
+  "final_holdout": {
+    "fold_id": "final_holdout",
+    "locked": true,
+    "train_start": "2025-06-20",
+    "train_end": "2026-11-13",
+    "oos_calib_start": "2026-08-22",
+    "oos_calib_end": "2026-11-13",
+    "oos_calib_days": 84,
+    "val_start": "2026-11-14",
+    "val_end": "2026-12-11",
+    "val_days": 28,
+    "target_scope": "gross_units_only_until_2026_12_25_return_embargo"
+  },
+  "cold_start_suite_e": {
+    "seed": 20261213,
+    "count": 30,
+    "gmv_share": 0.119044,
+    "product_ids": [
+      "01978c5c-c720-711c-aa52-23660bbb2599",
+      "01978c66-d940-7ed2-b651-07e9c0e9ab30",
+      "01978c68-ae00-73c3-87ac-38e2675dd5af",
+      "01978c7a-1320-73d1-9e4e-d30c20500494",
+      "01978c91-e0e0-7d53-b9c9-af88e776b886",
+      "01978c9f-9c80-7604-9d08-88596b7a2460",
+      "01978ca3-4600-7d83-8f92-7f421b19d8b8",
+      "01978ca5-1ac0-7ae5-b873-7a1fec955f87",
+      "01978caa-9900-739f-88cd-deeffffe77c8",
+      "01978cad-5820-76b2-8a5f-293ff75d599f",
+      "01978caf-2ce0-709c-bab6-9e684970ed9a",
+      "01978cc7-e500-7c56-ad1d-18d249fc2cd8",
+      "01978cce-4da0-7a38-99f3-8de3e5a4983b",
+      "01978ccf-3800-7a75-ac56-52115c0b9b10",
+      "01978cd4-b640-78b6-a20b-33476c93a791",
+      "01978cdd-de00-77bb-9f39-019ea8c6dbc0",
+      "01978ce8-da80-751b-af08-2e7c4a9c589e",
+      "01978cf3-d700-782c-a4a7-58dd1cfb655f",
+      "01978cf9-5540-7d40-959d-c7cd48998e5f",
+      "01978d0d-7980-7e7b-b514-2be8d8e70aeb",
+      "01978d0f-4e40-75be-a2d9-61337acc9970",
+      "01978d16-a140-78bc-867d-ce326016c743",
+      "01978d29-db20-79d4-a88b-0f536f07b60f",
+      "01978d2d-84a0-70c5-8769-19bfb0937085",
+      "01978d30-43c0-7b93-867b-8b0eb93c4b0b",
+      "01978d37-96c0-7d34-b442-fd370de4faf4",
+      "01978d48-fbe0-780b-928c-aec81b2bb2ec",
+      "01978d50-4ee0-7720-b195-c82b5bd67d4d",
+      "01978d60-c9a0-72d6-b9b3-f2f679d29001",
+      "01978d68-1ca0-7c63-997a-f537b49b4b72"
+    ]
+  },
+  "sha256": "db846eee3d62c5d02ecd4c89944e6a2ab7086080d08195a0b0bf3ff67e187cf0"
+}

@@ -1,0 +1,132 @@
+{
+  "manifest_sha256": "db846eee3d62c5d02ecd4c89944e6a2ab7086080d08195a0b0bf3ff67e187cf0",
+  "base_r2_winner": "M5a_LGBM_Poisson_DynScale",
+  "models": {
+    "M6_LGBM_Best_Plus_DualKRR": {
+      "summary": {
+        "suite_a_loss": 0.7839395008906898,
+        "suite_b_loss": 0.27922737255038854,
+        "suite_c_loss": 0.542253104677428,
+        "suite_d_loss": 0.6158472279679807,
+        "suite_e_loss": 1.2656798319495124,
+        "total_bias_pct": -0.10131469456355198,
+        "coverage_80": 0.8968878093213906,
+        "peak_wape": 0.7264898899708762,
+        "coherence_max_err": 1.8474111129762605e-13,
+        "suite_a_score": 0.12885188930748515,
+        "suite_b_score": 0.18947169422003263,
+        "suite_c_score": 0.038836397958778246,
+        "suite_d_score": 0.1245946603529352,
+        "suite_e_score": -0.07765376035299165,
+        "css_score": 0.10428887006119546,
+        "dm_vs_m6_stat": 0.0,
+        "dm_vs_m6_p": 1.0
+      }
+    },
+    "M7a_CatBoost_MultiQ_Plus_DualKRR": {
+      "summary": {
+        "suite_a_loss": 0.7948222346945459,
+        "suite_b_loss": 0.28377663986206353,
+        "suite_c_loss": 0.5317383347290748,
+        "suite_d_loss": 0.6272623186054732,
+        "suite_e_loss": 1.2656798319495124,
+        "total_bias_pct": -0.07618286747480449,
+        "coverage_80": 0.7726810384089874,
+        "peak_wape": 0.7220450642640154,
+        "coherence_max_err": 1.1368683772161603e-13,
+        "suite_a_score": 0.11675851605402943,
+        "suite_b_score": 0.17626629142232975,
+        "suite_c_score": 0.05747421500586736,
+        "suite_d_score": 0.10836850743253001,
+        "suite_e_score": -0.07765376035299165,
+        "css_score": 0.09823986989039513,
+        "dm_vs_m6_stat": 4.905295444696953,
+        "dm_vs_m6_p": 0.9999987150698062
+      }
+    },
+    "M7_Ensemble_LGB35_CB65_DualKRR": {
+      "summary": {
+        "suite_a_loss": 0.789878813694018,
+        "suite_b_loss": 0.28174348456485176,
+        "suite_c_loss": 0.5345973928684352,
+        "suite_d_loss": 0.6226977721079402,
+        "suite_e_loss": 1.2656798319495124,
+        "total_bias_pct": -0.08497900695586637,
+        "coverage_80": 0.7705860027326552,
+        "peak_wape": 0.7230096031584751,
+        "coherence_max_err": 1.1368683772161603e-13,
+        "suite_a_score": 0.12225186325757609,
+        "suite_b_score": 0.18216804060753622,
+        "suite_c_score": 0.05240642913987836,
+        "suite_d_score": 0.11485685096245402,
+        "suite_e_score": -0.07765376035299165,
+        "css_score": 0.10142250533668928,
+        "dm_vs_m6_stat": 4.27991275712757,
+        "dm_vs_m6_p": 0.9999826939786907
+      }
+    },
+    "M7_Ensemble_LGB50_CB50_DualKRR": {
+      "summary": {
+        "suite_a_loss": 0.7881339649372271,
+        "suite_b_loss": 0.28100169049510804,
+        "suite_c_loss": 0.5362315762677905,
+        "suite_d_loss": 0.6208719012376203,
+        "suite_e_loss": 1.2656798319495124,
+        "total_bias_pct": -0.08874878101917823,
+        "coverage_80": 0.7701609230302109,
+        "peak_wape": 0.723623432946462,
+        "coherence_max_err": 1.1368683772161603e-13,
+        "suite_a_score": 0.12419081606732174,
+        "suite_b_score": 0.1843212861332002,
+        "suite_c_score": 0.04950977886905206,
+        "suite_d_score": 0.11745226267626174,
+        "suite_e_score": -0.07765376035299165,
+        "css_score": 0.10241813015434108,
+        "dm_vs_m6_stat": 3.988165671884522,
+        "dm_vs_m6_p": 0.9999464101891692
+      }
+    },
+    "M7_Ensemble_LGB65_CB35_DualKRR": {
+      "summary": {
+        "suite_a_loss": 0.7866212757468202,
+        "suite_b_loss": 0.2803623113122347,
+        "suite_c_loss": 0.5379302748749926,
+        "suite_d_loss": 0.6191653361918636,
+        "suite_e_loss": 1.2656798319495124,
+        "total_bias_pct": -0.09251855508249018,
+        "coverage_80": 0.7700850159404888,
+        "peak_wape": 0.7243294273170874,
+        "coherence_max_err": 1.1368683772161603e-13,
+        "suite_a_score": 0.1258717829388606,
+        "suite_b_score": 0.18617724646084244,
+        "suite_c_score": 0.046498773015886785,
+        "suite_d_score": 0.11987808532458266,
+        "suite_e_score": -0.07765376035299165,
+        "css_score": 0.10322256810200658,
+        "dm_vs_m6_stat": 3.739508074937766,
+        "dm_vs_m6_p": 0.9998656536073368
+      }
+    },
+    "M7_Ensemble_LGB80_CB19_DualKRR": {
+      "summary": {
+        "suite_a_loss": 0.7853477567789197,
+        "suite_b_loss": 0.27980909286327965,
+        "suite_c_loss": 0.5397238228297313,
+        "suite_d_loss": 0.6176355115455576,
+        "suite_e_loss": 1.2656798319495124,
+        "total_bias_pct": -0.09628832914580268,
+        "coverage_80": 0.7701761044481554,
+        "peak_wape": 0.7251709207556223,
+        "coherence_max_err": 8.526512829121202e-14,
+        "suite_a_score": 0.12728697332224748,
+        "suite_b_score": 0.1877831033940729,
+        "suite_c_score": 0.04331964320041837,
+        "suite_d_score": 0.12205267766385286,
+        "suite_e_score": -0.07765376035299165,
+        "css_score": 0.10381489253371542,
+        "dm_vs_m6_stat": 3.4300285933412424,
+        "dm_vs_m6_p": 0.9996026006692836
+      }
+    }
+  }
+}
