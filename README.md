@@ -61,16 +61,27 @@ hierarchical-demand-forecasting/
 
 ### Bước 1: Cài đặt thư viện
 ```bash
+git clone https://github.com/hoangtrieusp/hierarchical-demand-forecasting.git
+cd hierarchical-demand-forecasting
 uv sync --python 3.12 --extra dev
 ```
 
-### Bước 2: Huấn luyện và xuất bundle mô hình
+### Bước 2: Tải bộ trọng số mô hình (`v1.0.0`) hoặc tự huấn luyện lại
+Bộ trọng số `artifacts/model_bundle_v1/` (`6.52 MB`) được lưu tại [Hugging Face Hub (`Ty-one/hierarchical-demand-forecasting`)](https://huggingface.co/Ty-one/hierarchical-demand-forecasting) và bản sao tại [GitHub Release `v1.0.0`](https://github.com/hoangtrieusp/hierarchical-demand-forecasting/releases/tag/v1.0.0).
+
+Tải nhanh từ Hugging Face Hub:
 ```bash
-uv run python scripts/train.py
+uv run hf download Ty-one/hierarchical-demand-forecasting --include "artifacts/model_bundle_v1/*" --local-dir .
 ```
 
-Để chỉ kiểm tra lại bundle đã lưu mà không cần train lại:
+Hoặc tải từ GitHub Release bằng GitHub CLI (`gh`):
 ```bash
+gh release download v1.0.0 -R hoangtrieusp/hierarchical-demand-forecasting -D artifacts/model_bundle_v1
+```
+
+Hoặc huấn luyện lại từ đầu (hoặc chỉ xác thực bundle đã tải):
+```bash
+uv run python scripts/train.py
 uv run python scripts/train.py --verify-only
 ```
 
